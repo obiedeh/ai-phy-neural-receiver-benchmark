@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use ai-phy-neural-receiver-benchmark, please cite it as below."
+type: software
+title: "ai-phy-neural-receiver-benchmark"
+abstract: "DeepRx-pattern neural receiver vs classical LS+LMMSE baseline on a Sionna-modeled 5G NR link (TDL-C, CP-OFDM). PyTorch backend, GPU-accelerated, ONNX-exportable."
+authors:
+  - family-names: Edeh
+    given-names: Obinna
+repository-code: "https://github.com/obiedeh/ai-phy-neural-receiver-benchmark"
+url: "https://obiedeh.github.io/ai-phy-neural-receiver-benchmark/reports/index.html"
+license: MIT
+version: 0.2.0
+keywords:
+  - neural receiver
+  - 5G NR
+  - Sionna
+  - ONNX
+references:
+  - type: article
+    title: "Sionna: An Open-Source Library for Next-Generation Physical Layer Research"
+    authors:
+      - family-names: Hoydis
+        given-names: Jakob
+      - family-names: Cammerer
+        given-names: Sebastian
+      - family-names: Ait Aoudia
+        given-names: "Fayçal"
+      - family-names: Vem
+        given-names: Avinash
+      - family-names: Binder
+        given-names: Nikolaus
+      - family-names: Marcus
+        given-names: Guillermo
+      - family-names: Keller
+        given-names: Alexander
+    year: 2022
+    doi: 10.48550/arXiv.2203.11854
+    url: "https://arxiv.org/abs/2203.11854"
+  - type: article
+    title: "DeepRx: Fully Convolutional Deep Learning Receiver"
+    authors:
+      - family-names: Honkala
+        given-names: Mikko
+      - family-names: Korpi
+        given-names: Dani
+      - family-names: Huttunen
+        given-names: Janne M. J.
+    year: 2020
+    doi: 10.48550/arXiv.2005.01494
+    url: "https://arxiv.org/abs/2005.01494"
